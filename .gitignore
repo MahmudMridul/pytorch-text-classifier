@@ -11,3 +11,6 @@ wheels/
 
 # SPEC file
 SPEC.md
+
+# Data folder
+data/
